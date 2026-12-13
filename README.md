@@ -16,8 +16,7 @@ model trained on one population still works on farmed abalone of known age.
 | Kaggle Playground Series S4E4 (`train.csv`, 90,615 specimens)                                         | Training, model selection, internal test      | https://www.kaggle.com/competitions/playground-series-s4e4                                                            |
 | Korean farmed abalone (_Haliotis discus hannai_), 94 specimens at ages 1, 2 and 3 years (282 records) | **Independent evaluation set, curated by us** | Supplementary Table S1 of Kho et al. (2023), _Int. J. Mol. Sci._ 24(17): 13388, https://doi.org/10.3390/ijms241713388 |
 
-The Kaggle data is **not included** in this repository. Download `train.csv` from the competition page and place it in
-`data/raw/`. The Korean supplementary file is included in `data/raw/korea_supplementary.xlsx`.
+
 
 `shared/prepare_data.py` builds the datasets used by every notebook:
 
