@@ -83,16 +83,14 @@ The neural network was evaluated zero-shot only (5.4 years).
 
 ## Team contributions
 
-| Member     | Contributions                                                   |
-| ---------- | --------------------------------------------------------------- |
-| Cheng Yang | Curated the independent Korean evaluation set; built the shared data pipeline (`prepare_data.py`: shared split, data checks, Korean data extraction and unit conversion) and `features.py`; rewrote the EDA; integrated the linear baseline into the shared pipeline and added its transfer model; rebuilt the neural network (5-fold CV design comparison, final and transfer models); wrote the model comparison and significance tests; defined the shared output format; set up the repository |
-| TODO       | TODO: e.g. linear regression baseline                           |
-| TODO       | TODO: e.g. Random Forest, XGBoost, Korean adaptation experiment |
-| TODO       | TODO                                                            |
+| Member(NetID) | Contributions                                                                                                                                                                                                                                    |
+| ------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| chengy5       | Curated the independent Korean evaluation set; built the shared data pipeline and feature module; Wrote the EDA; built the neural network; wrote the model comparison and significance tests; coordinated the shared data format and repository. |
+| TODO          | TODO: e.g. linear regression baseline                                                                                                                                                                                                            |
+| TODO          | TODO: e.g. Random Forest, XGBoost, Korean adaptation experiment                                                                                                                                                                                  |
+| TODO          | TODO                                                                                                                                                                                                                                             |
 
 ## Acknowledgements
 
-- The project topic and the initial engineered features (ratios found with OpenFE) build on an earlier course project
-  by one team member (ECS 171, UC Davis, Spring 2025). All code in this repository was rewritten for this project.
 - Korean abalone measurements: Kho et al. (2023), _Int. J. Mol. Sci._ 24(17): 13388.
-- TODO: describe any AI assistance used (for example, help with code structure, debugging and explanations).
+- We used Claude (Anthropic) as an AI assistant to discuss the project direction and outline, and for help with code structure, idea generation, syntax for image plotting.
